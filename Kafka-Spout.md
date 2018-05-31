@@ -12,9 +12,9 @@ KafkaSpout分析参考：
 
 1. [Kafka spout分析][1]
 2. [Kafka spout浅析][2]
-
+3. [Apache Kafka 集成][3]
 
  [1]: https://www.cnblogs.com/devos/p/4335302.html 
  [2]: https://blog.csdn.net/qq_26562641/article/details/56012498
-
+ [3]: http://cwiki.apachecn.org/pages/viewpage.action?pageId=2884700
 
